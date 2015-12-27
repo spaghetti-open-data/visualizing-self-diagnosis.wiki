@@ -21,6 +21,6 @@ Real-time visualization is a bit of a misnomer here. Data on pageviews become in
 We ran a test over one hour at random (2015-11-01 06:00:00). The result was this:
 
 * 29,424 articles were viewed at least once during that hour.
-* the maximum number of views per page was 98.
+* the maximum number of views per page was 495.
 
 
