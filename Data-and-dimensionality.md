@@ -22,5 +22,7 @@ We ran a test over one hour at random (2015-11-01 06:00:00). The result was this
 
 * 29,424 articles were viewed at least once during that hour.
 * the maximum number of views per page was 495.
+* the mean number of views per page is ~ 6.
+* the total number of pageviews of  articles in the WikiProject Medicine was ~ 184,000.
 
 
