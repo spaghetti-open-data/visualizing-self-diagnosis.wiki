@@ -16,7 +16,7 @@ A list of all pages in the medicine project is here: https://en.wikipedia.org/wi
 Real-time visualization is a bit of a misnomer here. Data on pageviews become instantaneously available once per hour. Records contain page title, number of views and traffic generated, but not a timestamp, so we need to distribute events that become available in one shot over the space of one hour. 
 
 * Each Wikipedia hourly dump is about 100 Mb and contains around 7 million records
-* WikiProject Medicine contains 30,765 articles.
+* WikiProject Medicine contains 30,765 articles. These are English language articles only. To use this English-language articles list as an entry point to the complete list of all medicine-related articles in all Wikipedias of any language, we need to go through .
 
 We ran a test over **one hour** at random (2015-11-01 06:00:00). The result was this:
 
@@ -24,5 +24,3 @@ We ran a test over **one hour** at random (2015-11-01 06:00:00). The result was 
 * the maximum number of views per page was 495.
 * the mean number of views per page is ~ 6.
 * the total number of pageviews of articles in the WikiProject Medicine was ~ 184,000 during that one hour.
-
-
